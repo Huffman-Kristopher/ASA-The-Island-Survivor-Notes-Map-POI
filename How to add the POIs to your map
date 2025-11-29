@@ -1,0 +1,6 @@
+All you need to do is locate your GameUserSettings.ini
+Usuaslly in a directory like C:\SteamLibrary\steamapps\common\ARK Survival Ascended\ShooterGame\Saved\Config\Windows
+Open it in a text editor like notpad
+copy the Map POIs and paste them into the GameUserSettings.ini under the [/Script/ShooterGame.ShooterGameUserSettings] header
+If you have a map marker or death marker already its easy to find. just scroll down until you see SavedMinimapMarks or use the find function
+after you have pasted the POIs save and start up your game. Icons should now show on your map.
